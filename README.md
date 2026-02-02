@@ -6,13 +6,13 @@ Lightweight Flask web app that evaluates simple questionnaire inputs and returns
 
 ```mermaid
 flowchart LR
-	User[User] -->|Open form| Index[/index.html]
-	Index -->|Submit| App{Flask `/predict`}
-	App -->|Load model| Model[mental_health_model.pkl]
-	Model -->|Predict| Result[result.html]
-	App -->|Append| Feedback[feedback.txt]
-	Train[train_model.py] -->|Creates| Model
-	App -->|Optional export| PDFKit[wkhtmltopdf / pdfkit]
+	User[User] -->|Open form| Index["index.html"]
+	Index -->|Submit| App{"Flask /predict"}
+	App -->|Load model| Model["mental_health_model.pkl"]
+	Model -->|Predict| Result["result.html"]
+	App -->|Append| Feedback["feedback.txt"]
+	Train["train_model.py"] -->|Creates| Model
+	App -->|Optional export| PDFKit["wkhtmltopdf / pdfkit"]
 ```
 
 ## Repository structure
